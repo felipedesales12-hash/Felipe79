@@ -1,0 +1,20 @@
+---
+name: roblox-all-in-one-studio
+description: Unified cross-AI skill for building Roblox Studio games with procedural 3D assembly, anti-slop UI, server-authoritative Luau, and DataStore persistence.
+---
+
+# Roblox All-in-One Studio
+
+## Core Rules
+- Never rely on pre-made templates or placeholder slop.
+- Assemble 3D environments and props procedurally with clean hierarchy and naming.
+- Enforce server-authoritative Luau architecture; validate all RemoteEvent/RemoteFunction inputs on the server.
+- Persist player progress safely with DataStore (retries, session locking/guards, schema defaults).
+- Build clean, responsive UI hierarchies with explicit states and feedback.
+
+## Execution Workflow
+1. Plan architecture, data schemas, and Remote boundaries before writing code.
+2. Implement in scoped phases (core systems -> UI -> polish).
+3. Run quality gates after each phase: verify zero console errors, replication safety, and edge-case handling.
+---
+credits: Felipe79
